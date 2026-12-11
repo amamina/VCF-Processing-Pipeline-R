@@ -24,25 +24,6 @@ Starting from a raw VCF file (from DELLY output in my case), this workflow:
 
 ---
 
-## Workflow overview
-
-The pipeline follows this flow:
-
-```
-VCF file
-   ↓
-Read into R (vcfR)
-   ↓
-Extract FIX fields (variants)
-   ↓
-Extract genotype matrix
-   ↓
-Combine into full dataset
-   ↓
-Export as TSV + Excel
-   ↓
-QC checks (chromosomes, quality, SNP/INDEL stats)
-```
 
 ---
 
